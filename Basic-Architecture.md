@@ -38,27 +38,4 @@ MPD / latency(mpd다운 완료 시간 - mpd 요청 시간)
 * Unity2018.1.0f2 personal(64bit)
 *  Nodejs v8.11.2.0
 * Android Device: Samsung Note8 Oreo
-                UnityWebRequest www = new UnityWebRequest(myUri);
-		www.downloadHandler = new DownloadHandlerBuffer();
-
-		System.DateTime start = System.DateTime.Now;
-		Debug.Log (start);
-
-		yield return www.SendWebRequest();
-
-		if (www.isNetworkError || www.isHttpError) {
-			Debug.Log (www.error);
-		} else
-                {
-			System.DateTime curr = System.DateTime.Now;
-			System.TimeSpan dateDiff = curr - start;
-                        bandwidth = www.downloadedBytes*8 / (dateDiff.TotalMilliseconds / 1000);
-                }
-## Demo
-<img src="https://raw.githubusercontent.com/sohyeonAn/CapstoneDesign-smart-AR-platform/master/image_test.png" width="250" height="400" >
-
-## 테스트 환경
-* Windows10 
-* Unity2018.1.0f2 personal(64bit)
-*  Nodejs v8.11.2.0
-* Android Device: Samsung Note8 Oreo
+                
