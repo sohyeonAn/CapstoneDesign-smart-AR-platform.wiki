@@ -1,6 +1,7 @@
 # Overview
 [[Introduction]]
-[[Architecture]]
+
+[[Basic Architecture]]
 
 # User Guide
 [[Quick start]]
