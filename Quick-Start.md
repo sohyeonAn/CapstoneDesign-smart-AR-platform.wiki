@@ -21,6 +21,10 @@ license key를 생성하고<br/> target database를 만들어 자신의 Unity pr
 ### 3단계. Nodejs 서버 실행
 cmd를 실행해 본 프로그램을 clone한 폴더로 이동후, Nodejs라는 이름의 폴더에서 **main.js**를 실행합니다.
 
+### 4단계. 서버 지정하기
+Unity project에서 Asset\MyScripts\SelectContentType.cs 파일을 오픈합니다.<br/>
+`private string url = "http://192.168.35.123:3000/";`<br/>
+이 부분을 자신의 서버주소로 바꿔줍니다.
 
-### 4단계. 안드로이드 APK 빌드하기
+### 5단계. 안드로이드 APK 빌드하기
 안드로이드 디바이스를 PC에 연결 한 후, Unity 프로젝트에서 **File - Build & Run** 을 통해 실행합니다.
