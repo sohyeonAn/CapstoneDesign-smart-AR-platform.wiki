@@ -1,8 +1,8 @@
 
-# 시작하기
+# 빠르게 시작하기
 본 프로그램을 실행하기 위한 빠른 시작 가이드 입니다. 
 
-이 프로그램을 시작하기 위해서는 [Unity](https://unity3d.com/kr/get-unity/download)와 [Nodejs](https://nodejs.org/ko/download/)가 우선적으로 설치되어야 합니다.
+※이 프로그램을 시작하기 위해서는 [Unity](https://unity3d.com/kr/get-unity/download)와 [Nodejs](https://nodejs.org/ko/download/)가 우선적으로 설치되어야 합니다.
 
 ###  1단계. Unity Project 열기
 본 프로그램을 clone하여 Unity라는 이름의 폴더를 Unity 에서 오픈합니다.
@@ -15,7 +15,8 @@ SampleScene에서 ImageTarget으로 추가되어 있는 객체들을
 
 *ImageTarget의 이미지는 Asset\Editor\Vufoia\ImageTargetTextures\Test 에서 확인할 수 있습니다.<br/><br/>
 *Target Marker를 자신이 원하는 객체로 바꾸고 싶다면 [Vuforia](https://www.vuforia.com/)에 가입하여
-license key를 생성하고<br/> target database를 만들어 자신의 Unity project에 import합니다.
+license key를 생성하고<br/> target database를 만들어 자신의 Unity project에 import합니다.<br/>
+자세한 내용은 Vuforia 
 
 ### 3단계. Nodejs 서버 실행
 cmd를 실행해 본 프로그램을 clone한 폴더로 이동후, Nodejs라는 이름의 폴더에서 **main.js**를 실행합니다.
