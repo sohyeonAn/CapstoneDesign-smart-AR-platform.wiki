@@ -16,7 +16,7 @@ SampleScene에서 ImageTarget으로 추가되어 있는 객체들을
 *ImageTarget의 이미지는 Asset\Editor\Vufoia\ImageTargetTextures\Test 에서 확인할 수 있습니다.<br/><br/>
 *Target Marker를 자신이 원하는 객체로 바꾸고 싶다면 [Vuforia](https://www.vuforia.com/)에 가입하여
 license key를 생성하고<br/> target database를 만들어 자신의 Unity project에 import합니다.<br/>
-자세한 내용은 Vuforia 
+자세한 내용은 [여기](https://library.vuforia.com/articles/Training/getting-started-with-vuforia-in-unity.html)를 참고 하세요.
 
 ### 3단계. Nodejs 서버 실행
 cmd를 실행해 본 프로그램을 clone한 폴더로 이동후, Nodejs라는 이름의 폴더에서 **main.js**를 실행합니다.
