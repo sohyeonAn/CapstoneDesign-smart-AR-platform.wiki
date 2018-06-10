@@ -7,7 +7,7 @@ This is a quick start guide for running this program.
 ### Step1. Open Unity Project
 Clone this program and open a folder named Unity in Unity.
 
-### Step2.. Check Target Marker
+### Step2. Check Target Marker
 SampleScene is added automatically when you run the program. <br/>
 The objects added by ImageTarget in SampleScene
 When it recognizes it as a camera, AR content appears above it. <br/>
