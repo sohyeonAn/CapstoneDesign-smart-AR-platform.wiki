@@ -40,7 +40,7 @@ MPD / latency(mpd다운 완료 시간 - mpd 요청 시간)
 
 
 ## Demo
-<img src="https://raw.githubusercontent.com/sohyeonAn/CapstoneDesign-smart-AR-platform/master/image_test.png" width="250" height="400" >
+<img src="https://raw.githubusercontent.com/sohyeonAn/CapstoneDesign-smart-AR-platform/master/demo.gif" >
 
 ## 테스트 환경
 * Windows10 
